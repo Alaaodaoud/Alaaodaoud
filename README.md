@@ -1,82 +1,49 @@
 <div align="center">
-  <h1>👋 Welcome to Alaa Daoud's GitHub Profile!</h1>
-  <p>
-    🚀 Full-Stack Developer | Turning Ideas into Digital Solutions
-  </p>
-  <br>
-  <a href="https://linkedin.com/in/aodaoud">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-  </a>
-  <a href="mailto:alaa.cs.94@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email Badge">
-  </a>
-  <a href="https://x.com/alaacs941">
-    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X Badge">
-  </a>
+
+# Alaa Daoud
+
+**Full-Stack Software Engineer** · C# / ASP.NET · SQL · REST
+
+Building reliable web applications, modernizing .NET systems, and shipping practical business software.
+
+[LinkedIn](https://www.linkedin.com/in/aodaoud/) · [Email](mailto:alaa.cs.94@gmail.com) · [X](https://x.com/alaacs941)
+
 </div>
 
 ---
 
-## 🚀 About Me
+## About
 
-Hey there! I'm **Alaa Daoud**, a passionate **Full-Stack Developer** with a focus on **.NET 8.0** and **Python**. I specialize in transforming ideas into scalable and robust web applications that drive business growth.
+I am a full-stack engineer with a focus on **C# and ASP.NET**. I design and maintain web applications, APIs, and SQL-backed systems, and I have hands-on experience migrating legacy applications (including VB6 and .NET Framework) to modern .NET.
 
-- 🛠 **Tech Stack**: .NET, Python, HTML, CSS, JavaScript, React, ASP.NET Core, Flask
-- 🌐 **Web Development**: Full-Stack development with a strong focus on user experience and performance.
-- 🔄 **Continuous Learner**: Always exploring new technologies to stay ahead in the fast-paced world of software development.
-- 🎯 **Problem Solver**: Enthusiastic about tackling complex challenges and turning them into opportunities.
+I also work across the rest of a typical delivery stack: **Python desktop tools**, **WordPress**, **REST APIs**, **IIS**, and **Git**. I am open to roles and freelance projects in the Gulf, Jordan, and remote.
 
----
+## Technical skills
 
-## 💻 What I Do
+- **Backend:** C#, ASP.NET Core / ASP.NET, REST APIs, IIS
+- **Data:** SQL Server, relational modeling, query-focused work
+- **Modernization:** .NET Framework and VB6 migration to current .NET
+- **Frontend & sites:** TypeScript, React, Next.js, HTML/CSS, WordPress
+- **Other:** Python (desktop), Git, Docker (used in my own SaaS work)
 
-🔧 **Software Development**  
-Designing and developing efficient, scalable, and user-friendly software solutions.
+## Featured work
 
-⚙️ **Tech Skills & Tools**  
-- **Languages**: .NET 8.0, Python, JavaScript, HTML, CSS
-- **Frameworks**: ASP.NET Core, Flask, React
-- **Tools & Platforms**: Git, Docker, Azure, SQL Server, Visual Studio Code, PyCharm
+> The public repositories below will be updated as flagship projects are published. Until then, this is the accurate picture of what is already public.
 
-🚀 **E-commerce & CMS Solutions**  
-Creating seamless WordPress & Shopify solutions for online businesses.
+- **[agency-portfolio](https://github.com/Alaaodaoud/agency-portfolio)** — Bilingual (Arabic/English, RTL) Next.js + TypeScript agency site, with a live demo: [agency-portfolio-gold.vercel.app](https://agency-portfolio-gold.vercel.app)
 
----
+Upcoming public showcases (planned, not published yet):
 
-## 🌟 Why Work With Me?
+- **Lintel** — Multi-tenant ASP.NET Core SaaS starter (organizations, roles, plans, billing hooks, English/Arabic)
+- A compact **.NET modernization sample** (legacy-to-modern patterns, API + SQL)
+- A small **document-workflow / paper-to-digital** demo aligned with my SaaS work
 
-💡 **Innovative Problem Solver**  
-I excel at breaking down complex challenges and turning them into practical solutions.
+## What I am looking for
 
-🤝 **Collaborative & Team-Oriented**  
-I thrive in collaborative environments where ideas flow and innovation happens.
-
-🔍 **Attention to Detail**  
-Clean, maintainable, and efficient code is my priority.
-
----
-
-## 🌠 Motivational Thought
-
-> "Code is like a puzzle, and solving it brings me the same joy as completing a challenging game. Let's build something great together—one line of code at a time!"
-
----
-
-## 📫 Let's Connect!
-<div align="center">
-  <a href="mailto:alaa.cs.94@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge">
-  </a>
-  <a href="https://linkedin.com/in/aodaoud">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-  </a>
-  <a href="https://x.com/alaacs941">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Badge">
-  </a>
-</div>
+Full-stack or .NET engineering roles, and freelance work building or modernizing business systems. If that sounds useful, the fastest contact is email or LinkedIn.
 
 ---
 
 <div align="center">
-  <p>💻 Built with ❤️ by Alaa Daoud | 🚀 Let's create something amazing together!</p>
+Thanks for visiting.
 </div>
